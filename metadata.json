@@ -1,0 +1,6 @@
+{
+  "name": "BrainQuizs",
+  "description": "All-in-One Online Quiz & Test Platform with role-based dashboards, server-authoritative timed test engine, AI test generation with High Thinking, aspect ratio image generation, and real-time evaluation.",
+  "requestFramePermissions": ["fullscreen"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
